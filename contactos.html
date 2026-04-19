@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Contacto</h1></header>
+  <nav>... (igual que en biografía) ...</nav>
+  <main>
+    <section class="caja">
+      <h2>Información</h2>
+      <ul>
+        <li>Email: <a href="mailto:waldhir@example.com">waldhir@example.com</a></li>
+        <li>Teléfono: +51 961222779</li>
+        <li>GitHub: <a href="https://github.com/waldhir" target="_blank">github.com/yeferson</a></li>
+      </ul>
+    </section>
+    <section class="caja">
+      <h2>Formulario</h2>
+      <form action="mailto:waldhir@example.com" method="post" enctype="text/plain">
+        <label>Nombre:</label><br>
+        <input type="text" name="nombre" required><br><br>
+        <label>Correo:</label><br>
+        <input type="email" name="correo" required><br><br>
+        <label>Mensaje:</label><br>
+        <textarea name="mensaje" rows="5"></textarea><br><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpiar">
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 - Programación Web</p></footer>
+</body>
+</html>
